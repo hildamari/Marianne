@@ -523,10 +523,15 @@ discord-api-types@^0.37.67:
   resolved "https://registry.yarnpkg.com/discord-api-types/-/discord-api-types-0.37.67.tgz#c4280aa122104ea74e103884ba27e8218210bef8"
   integrity sha512-4HEzUEmwGPXWJdVhGZ/K+9eWs8kurdn5r/I8qD3/0hb14I0MZvx8K/JOyLhKLgcR4/8/jcr6Xej820BNgNXN7A==
 
-discord-api-types@^0.38.59, discord-api-types@^0.38.60:
+discord-api-types@^0.38.59:
   version "0.38.60"
   resolved "https://registry.yarnpkg.com/discord-api-types/-/discord-api-types-0.38.60.tgz#df5ede47975b3c0c1c3d2551dbcc8786423f7b7b"
   integrity sha512-2xPScuQP3WOf3H4EKWLzvnhlfNl8sBMD+krT8CcjMVJa6o9D/6ssOSgKPTvHyIhQDKUX+gvUJZ43U4HqE+6tsA==
+
+discord-api-types@^0.38.62:
+  version "0.38.62"
+  resolved "https://registry.yarnpkg.com/discord-api-types/-/discord-api-types-0.38.62.tgz#afc45b1f75c64c8cd2dcd16289b6f10e359c0fd8"
+  integrity sha512-HaBNBR5/IexJZg4Cvehcvf4jJ1d/0eXkPz0B+qeDTDcgG8t3UAqzRq2Ve9FaJbSbGPHliAAYMEwakSOB0fM79Q==
 
 discord.js@^14.14.1:
   version "14.14.1"
