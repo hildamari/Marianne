@@ -1,4 +1,4 @@
-FROM node:26.14.0
+FROM node:26.15.1
 
 # Create app directory
 WORKDIR /src
